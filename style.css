@@ -99,3 +99,5 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-col
 .size-card .big{font-family:'Archivo Black',Arial,sans-serif;font-size:1.6rem;line-height:1}
 .summary h3{color:#43a9ee}.summary .total b{color:#fff;font-size:1.2rem}.msg{color:#7cc4f4}
 @media(max-width:800px){.gallery{grid-template-columns:1fr 1fr}}
+.hero:before{opacity:.85}.hero:after{background:linear-gradient(90deg,#111111f2 30%,#111111a8 60%,#11111133)}
+h1{font-size:clamp(2rem,4.2vw,3rem)}.hero.small h1{font-size:clamp(1.8rem,3.6vw,2.6rem)}
